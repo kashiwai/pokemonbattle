@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pokemon-card-battle",
+  "main": "src/index.tsx",
+  "compatibility_date": "2025-08-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "pages_build_output_dir": "./dist"
+
+  // D1 Database for card data, user profiles, and game state (temporarily disabled)
+  // "d1_databases": [
+  //   {
+  //     "binding": "DB",
+  //     "database_name": "pokemon-battle-db",
+  //     "database_id": ""
+  //   }
+  // ]
+}
